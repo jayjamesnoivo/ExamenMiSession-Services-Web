@@ -1,0 +1,55 @@
+@use "../assets/styles/mixins" as *;
+
+.article {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid var(--gray-1);
+  border-radius: 8px;
+  color: var(--text-color);
+
+  .nom {
+    flex: 1;
+    font-weight: 600;
+  }
+
+  .quantite {
+    font-weight: 500;
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    button {
+      cursor: pointer;
+      min-width: 35px;
+    }
+
+    @include xs {
+      flex-direction: column;
+      align-items: stretch;
+      width: 100%;
+    }
+  }
+
+  .supprimer {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+
+    &:hover {
+      background-color: #bb2d3b;
+    }
+  }
+
+  @include xs {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

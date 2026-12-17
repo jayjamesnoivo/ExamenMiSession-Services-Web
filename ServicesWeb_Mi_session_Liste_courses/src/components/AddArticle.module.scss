@@ -1,0 +1,30 @@
+@use "../assets/styles/mixins" as mixin;
+
+.addArticle {
+  h2 {
+    margin-bottom: 16px;
+    font-size: 1.25rem;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 8px;
+  }
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+
+  input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid var(--gray-1);
+    border-radius: 3px;
+    font-size: 1rem;
+  }
+
+  @include mixin.xs {
+    flex-direction: column;
+  }
+}

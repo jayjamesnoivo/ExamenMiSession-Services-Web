@@ -1,0 +1,14 @@
+// Adaptations de la base commune pour la liste de courses.
+button {
+  font-family: var(--font-family);
+}
+
+input {
+  min-width: 0;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--favoris);
+  outline-offset: 3px;
+}
